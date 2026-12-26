@@ -15,6 +15,6 @@ Building web games, lyric visualizers, and playful interfaces with JavaScript. E
 
 ### selected work
 
-- [your-agent-x-spotify](https://github.com/StevenMrKnight/your-agent-x-spotify) — fullscreen kinetic-typography lyric visualizer synced with Spotify · [live](https://stevenmrknight.github.io/your-agent-x-spotify/)
-- [save-my-rupiah](https://github.com/StevenMrKnight/save-my-rupiah) — Flappy Bird-style game on a USD/IDR exchange-rate chart · [live](https://stevenmrknight.github.io/save-my-rupiah/)
-- [victor-von-doom-portfolio](https://github.com/StevenMrKnight/victor-von-doom-portfolio) — Doctor Doom's greatest comic achievements · [live](https://stevenmrknight.github.io/victor-von-doom-portfolio/)
+- [your-agent-x-spotify](https://github.com/VictorTimely17/your-agent-x-spotify) — fullscreen kinetic-typography lyric visualizer synced with Spotify · [live](https://victortimely17.github.io/your-agent-x-spotify/)
+- [save-my-rupiah](https://github.com/VictorTimely17/save-my-rupiah) — Flappy Bird-style game on a USD/IDR exchange-rate chart · [live](https://victortimely17.github.io/save-my-rupiah/)
+- [victor-von-doom-portfolio](https://github.com/VictorTimely17/victor-von-doom-portfolio) — Doctor Doom's greatest comic achievements · [live](https://victortimely17.github.io/victor-von-doom-portfolio/)
